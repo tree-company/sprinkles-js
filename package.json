@@ -33,6 +33,6 @@
     "playwright": "^1.64.1",
     "prettier": "^3.10.1",
     "stylelint": "^16.26.1",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   }
 }
